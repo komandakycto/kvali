@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kvali — Data Deletion</title>
+    <link rel="alternate" hreflang="en" href="data-deletion.html">
+    <link rel="alternate" hreflang="ru" href="ru/data-deletion.html">
+    <style>
+        :root {
+            --bg: #fcf9f2;
+            --surface: #f3eee4;
+            --text: #1c1a17;
+            --heading: #1c1a17;
+            --link: #1c1a17;
+            --rule: #8f887e;
+            --border: #dcd8d0;
+            --muted: #6b655d;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "PT Serif", Georgia, "Times New Roman", serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .lang {
+            text-align: right;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            color: var(--heading);
+            font-size: 1.8rem;
+            line-height: 1.3;
+            margin-bottom: 0.25rem;
+        }
+        .subtitle {
+            color: var(--text);
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+        .effective-date {
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        h2 {
+            color: var(--heading);
+            font-size: 1.25rem;
+            line-height: 1.4;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.35rem;
+            border-bottom: 1px solid var(--border);
+        }
+        h3 {
+            color: var(--heading);
+            font-size: 1.05rem;
+            margin-top: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+        p { margin-bottom: 0.85rem; }
+        a {
+            color: var(--link);
+            text-decoration: underline;
+            text-decoration-color: var(--rule);
+            text-underline-offset: 0.15em;
+            overflow-wrap: anywhere;
+        }
+        a:hover { text-decoration-color: currentColor; }
+        ul, ol {
+            margin-bottom: 0.85rem;
+            padding-left: 1.5rem;
+        }
+        li { margin-bottom: 0.35rem; }
+        .table-wrap { overflow-x: auto; margin-bottom: 1rem; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        th, td {
+            text-align: left;
+            padding: 0.5rem 0.75rem;
+            border: 1px solid var(--border);
+            vertical-align: top;
+        }
+        th {
+            background: var(--surface);
+            color: var(--heading);
+        }
+        code {
+            font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+            background: var(--surface);
+            padding: 0.1rem 0.35rem;
+            border-radius: 3px;
+            font-size: 0.85em;
+        }
+        .highlight {
+            background: var(--surface);
+            border-left: 3px solid var(--rule);
+            padding: 0.75rem 1rem;
+            margin-bottom: 1rem;
+            border-radius: 0 4px 4px 0;
+        }
+        .highlight p:last-child { margin-bottom: 0; }
+        .note {
+            color: var(--muted);
+            font-size: 0.9rem;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 1.5rem;
+        }
+        pre.licence {
+            font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 1rem;
+            font-size: 0.78rem;
+            line-height: 1.5;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .component { margin-bottom: 2rem; }
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+        .footer a { color: var(--muted); }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #262320;
+                --surface: #2e2a27;
+                --text: #ede7dd;
+                --heading: #ede7dd;
+                --link: #ede7dd;
+                --rule: #78736d;
+                --border: #4c4844;
+                --muted: #a8a096;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<p class="lang"><a href="ru/data-deletion.html" hreflang="ru" lang="ru">Русский</a></p>
+<h1>Data Deletion</h1>
+<p class="subtitle">Kvali — Spaced Repetition of Georgian Words for Android</p>
+<p class="effective-date">Last Updated: December 20, 2026</p>
+
+<div class="highlight">
+    <p>
+        <strong>Kvali has no account.</strong> We never ask you to register, we run no
+        servers, and we hold no copy of your words, answers or recordings. They are on your
+        phone, and in any backups and exported files you keep in your own storage. The App
+        does send statistics and crash reports to Google's Firebase services, which keep them
+        for us; they contain none of your words, translations, answers or recordings.
+        If you use the optional language model, its requests go from your phone to OpenAI
+        under your own OpenAI account. Section 1 explains how to erase what is on the phone,
+        Section 2 what is in your storage, Section 3 how to stop statistics and crash reports
+        and what happens to those already sent, and Section 4 what Google and OpenAI hold.
+    </p>
+</div>
+
+<!-- ======================================== -->
+<h2>1. Data on Your Phone</h2>
+<ul>
+    <li><strong>Delete a word</strong> — <strong>Delete</strong> on the word's screen. The
+        word moves to <strong>Settings → Data → Deleted</strong>, where it can be restored. This does
+        not erase it: the word, its history and its recordings stay in the App's data and in
+        later backups. The App currently has no command that erases a single word for
+        good.</li>
+    <li><strong>Delete a recording</strong> — the × next to it in the
+        <strong>Pronunciation</strong> section of the word's screen. This deletes the audio
+        file from the phone. Copies already in local snapshots or in backups stay there.</li>
+    <li><strong>Delete your OpenAI API key</strong> — <strong>Settings → LLM → Key and
+        model → Delete key</strong>. The key is erased from the phone and the language-model
+        buttons disappear. The key is never in a backup or a local snapshot.</li>
+    <li><strong>Erase everything</strong> — Android
+        <strong>Settings → Apps → Kvali → Storage</strong> (on some phones
+        <strong>Storage &amp; cache</strong>) <strong>→ Clear storage</strong> (on some phones
+        <strong>Clear data</strong>), or uninstall the App. This removes all of the App's data
+        from the phone: words, study history, recordings, settings, local snapshots, your
+        OpenAI API key, the App's access to your backup place, and the identifiers and unsent reports of the
+        Firebase libraries. It can only be undone by restoring a backup.</li>
+</ul>
+
+<!-- ======================================== -->
+<h2>2. Backups and Exported Files</h2>
+<p>
+    Uninstalling the App or clearing its data does not touch files in your own storage.
+    Delete them there:
+</p>
+<ul>
+    <li><strong>Backups</strong> — in the place you chose under
+        <strong>Settings → Backup → Backup place</strong>: the files named
+        <code>kvali-</code> followed by a date and time and <code>.zip</code> in your backup
+        folder, or the two backup files if you chose two files. Your storage service may keep
+        deleted files in its trash for a while; empty it if you want them gone at once.</li>
+    <li><strong>Exported words</strong> — any <code>words.tsv</code> files you saved with
+        <strong>Export words.tsv</strong>.</li>
+    <li><strong>Exported CSV files</strong> — the answer log and the word list you saved from
+        <strong>Statistics → In detail</strong>, named <code>kvali-journal.csv</code> and
+        <code>kvali-words.csv</code> unless you renamed them when saving. They contain your
+        words, their translations and the answers you typed.</li>
+</ul>
+<div class="highlight">
+    <p>
+        <strong>Order matters.</strong> While the App is installed and has a backup place, it
+        keeps writing new backups there, and it has no switch to stop. To erase everything,
+        clear the App's data or uninstall it first, then delete the backups. Otherwise the next
+        backup may write a fresh copy of everything.
+    </p>
+    <p>
+        To delete only the backups in one place and keep your data on the phone, first choose
+        another place under <strong>Settings → Backup → Backup place</strong>: a different
+        folder, or two new files. The App then stops writing to the old place and gives up its
+        access to it. Wait until a backup has been written to the new place, then delete the
+        old files.
+    </p>
+</div>
+
+<!-- ======================================== -->
+<h2>3. Statistics and Crash Reports</h2>
+<p>
+    The App sends usage statistics and crash reports to Google Analytics for Firebase and
+    Firebase Crashlytics, which Google runs for us as our processor (our
+    <a href="privacy-policy.html">Privacy Policy</a>, Section 6, lists what they contain).
+    They carry no name, email address or account, only random identifiers that the Firebase
+    libraries create for the App on your phone.
+</p>
+<ul>
+    <li><strong>Stop them</strong> — <strong>Settings → Statistics</strong>: turn off
+        <strong>Usage statistics</strong> and <strong>Crash reports</strong>. Statistics
+        stop at once, and the statistics data on the phone is cleared, including its
+        app-instance ID; if you turn statistics on again, a new ID is created. The App's own
+        reports of caught failures stop at once; Crashlytics stops reporting crashes from the
+        next start of the App and then deletes the reports not yet sent.</li>
+    <li><strong>Erase what is on the phone</strong> — clearing the App's data or
+        uninstalling it (Section 1) also removes the identifiers and unsent reports that the
+        Firebase libraries keep. After its data is cleared, the App starts as if newly
+        installed: crash reports are on again, and so are statistics, or, in the EEA, the UK
+        and Switzerland, the App asks about them again. If you keep using the App, turn them
+        off again in <strong>Settings → Statistics</strong>.</li>
+    <li><strong>What was already sent</strong> — stays with Google until its retention
+        period ends (Privacy Policy, Section 11). Statistics are kept for 14 months and then
+        removed in Google's monthly deletion process — for an installation that keeps
+        sending statistics, Google may count the 14 months of its installation data from its
+        latest activity; Google starts removing crash reports
+        90 days after it received them. Firebase starts deleting the Firebase installation
+        ID after 270 days in which the installation was not active. Totals that are not linked to any installation, such as the
+        number of users in a country, are not affected. Turning the switches off does not
+        shorten these periods.</li>
+</ul>
+
+<!-- ======================================== -->
+<h2>4. Data Held by Google and OpenAI</h2>
+<p>
+    Google Play and Android are run by Google under the
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+    Your Google Account, your install history and any review you post on Google Play are
+    managed in your Google Account, not by us. If you have allowed your phone to share usage
+    and diagnostics data with Google, Google may hold reports of the App's crashes; they do
+    not tell us who you are, and we cannot find or delete yours. These reports come from
+    Android and Google Play, not from the Firebase services in Section 3.
+</p>
+<p>
+    Language model requests (our <a href="privacy-policy.html">Privacy Policy</a>,
+    Section 6) go to OpenAI under your own OpenAI account and your terms with OpenAI for its
+    API, and never reach us, so we cannot see or delete them. OpenAI keeps requests and
+    answers to detect abuse, by default for up to 30 days, or longer where the law requires
+    it or to protect its services or others from harm, as its
+    <a href="https://developers.openai.com/api/docs/guides/your-data" target="_blank" rel="noopener">API data controls</a>
+    describe. The App asks OpenAI not to store the answer, so no stored answer appears in
+    your OpenAI account, and OpenAI's documentation gives no way to delete the requests
+    sooner. For questions about them, contact
+    <a href="https://help.openai.com" target="_blank" rel="noopener">OpenAI Support</a>. Deleting the key
+    in the App does not delete anything at OpenAI; revoking or deleting the key in your
+    OpenAI account stops any further use of it.
+</p>
+
+<!-- ======================================== -->
+<h2>5. Requesting Deletion by Email</h2>
+<p>
+    Write to
+    <a href="mailto:support-komandakycto@proton.me">support-komandakycto@proton.me</a> and
+    ask us to delete your data. Apart from the statistics and crash reports in Section 3,
+    the only data about you we may hold is email you have sent us; we will delete it, except
+    what the law requires or allows us to keep, for example to establish or defend legal
+    claims. We
+    aim to answer within one month, or sooner where the law that applies to you requires it.
+    Please do not send identity documents unless we ask for something we reasonably need in
+    order to verify your request.
+</p>
+<p>
+    For statistics and crash reports, an email request can do little. Their identifiers are
+    random, the App does not show them to you, and nothing in them tells us who you are, so
+    we cannot find which records are yours. If you give us information that does let us find
+    them, we will act on your request. Otherwise, turning them off as described in Section 3 stops
+    new statistics at once and new crash reports from the next start of the App, and Google
+    deletes the records already sent after their periods, in its regular deletion
+    process.
+</p>
+
+<div class="footer">
+    <p>&copy; 2026 Leonid Korsakov. All rights reserved.</p>
+    <p>
+        <a href="privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp;
+        <a href="terms-of-service.html">Terms of Service</a> &nbsp;|&nbsp;
+        <a href="third-party-notices.html">Third-Party Notices</a>
+    </p>
+</div>
+
+</div>
+</body>
+</html>

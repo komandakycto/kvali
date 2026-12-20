@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- Published as index.html at https://komandakycto.github.io/kvali/ while there is no landing page
+     (spec §16 «Решено 2026-11-25»). Plain list of the documents, no calls to action. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Kvali — Legal Documents</title>
+    <style>
+        :root {
+            --bg: #fcf9f2;
+            --surface: #f3eee4;
+            --text: #1c1a17;
+            --heading: #1c1a17;
+            --link: #1c1a17;
+            --rule: #8f887e;
+            --border: #dcd8d0;
+            --muted: #6b655d;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "PT Serif", Georgia, "Times New Roman", serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 560px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: var(--heading);
+            font-size: 1.8rem;
+            line-height: 1.3;
+            margin-bottom: 0.25rem;
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        h2 {
+            color: var(--heading);
+            font-size: 1.05rem;
+            margin-top: 1.75rem;
+            margin-bottom: 0.5rem;
+        }
+        ul { list-style: none; }
+        li { margin-bottom: 0.5rem; }
+        a {
+            color: var(--link);
+            text-decoration: underline;
+            text-decoration-color: var(--rule);
+            text-underline-offset: 0.15em;
+            overflow-wrap: anywhere;
+        }
+        a:hover { text-decoration-color: currentColor; }
+        .note {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-top: 0.75rem;
+        }
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+        .footer a { color: var(--muted); }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #262320;
+                --surface: #2e2a27;
+                --text: #ede7dd;
+                --heading: #ede7dd;
+                --link: #ede7dd;
+                --rule: #78736d;
+                --border: #4c4844;
+                --muted: #a8a096;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<h1>Kvali</h1>
+<p class="subtitle">Legal documents · Юридические документы</p>
+
+<h2>English</h2>
+<ul>
+    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    <li><a href="terms-of-service.html">Terms of Service</a></li>
+    <li><a href="data-deletion.html">Data Deletion</a></li>
+    <li><a href="third-party-notices.html">Third-Party Notices</a></li>
+</ul>
+
+<h2 lang="ru">Русский</h2>
+<ul lang="ru">
+    <li><a href="ru/privacy-policy.html" hreflang="ru">Политика конфиденциальности</a></li>
+    <li><a href="ru/terms-of-service.html" hreflang="ru">Условия использования</a></li>
+    <li><a href="ru/data-deletion.html" hreflang="ru">Удаление данных</a></li>
+    <li><a href="ru/third-party-notices.html" hreflang="ru">Лицензии сторонних компонентов</a></li>
+</ul>
+<p class="note">
+    The English versions are binding.
+    <span lang="ru">Русские тексты — перевод; при расхождении действует английский.</span>
+</p>
+
+<div class="footer">
+    <p>&copy; 2026 Leonid Korsakov</p>
+    <p><a href="mailto:support-komandakycto@proton.me">support-komandakycto@proton.me</a></p>
+</div>
+
+</div>
+</body>
+</html>

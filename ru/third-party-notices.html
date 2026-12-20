@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kvali — Лицензии сторонних компонентов</title>
+    <link rel="alternate" hreflang="en" href="../third-party-notices.html">
+    <link rel="alternate" hreflang="ru" href="third-party-notices.html">
+    <style>
+        :root {
+            --bg: #fcf9f2;
+            --surface: #f3eee4;
+            --text: #1c1a17;
+            --heading: #1c1a17;
+            --link: #1c1a17;
+            --rule: #8f887e;
+            --border: #dcd8d0;
+            --muted: #6b655d;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "PT Serif", Georgia, "Times New Roman", serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .lang {
+            text-align: right;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            color: var(--heading);
+            font-size: 1.8rem;
+            line-height: 1.3;
+            margin-bottom: 0.25rem;
+        }
+        .subtitle {
+            color: var(--text);
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+        .effective-date {
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        h2 {
+            color: var(--heading);
+            font-size: 1.25rem;
+            line-height: 1.4;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.35rem;
+            border-bottom: 1px solid var(--border);
+        }
+        h3 {
+            color: var(--heading);
+            font-size: 1.05rem;
+            margin-top: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+        p { margin-bottom: 0.85rem; }
+        a {
+            color: var(--link);
+            text-decoration: underline;
+            text-decoration-color: var(--rule);
+            text-underline-offset: 0.15em;
+            overflow-wrap: anywhere;
+        }
+        a:hover { text-decoration-color: currentColor; }
+        ul, ol {
+            margin-bottom: 0.85rem;
+            padding-left: 1.5rem;
+        }
+        li { margin-bottom: 0.35rem; }
+        .table-wrap { overflow-x: auto; margin-bottom: 1rem; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        th, td {
+            text-align: left;
+            padding: 0.5rem 0.75rem;
+            border: 1px solid var(--border);
+            vertical-align: top;
+        }
+        th {
+            background: var(--surface);
+            color: var(--heading);
+        }
+        code {
+            font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+            background: var(--surface);
+            padding: 0.1rem 0.35rem;
+            border-radius: 3px;
+            font-size: 0.85em;
+        }
+        .highlight {
+            background: var(--surface);
+            border-left: 3px solid var(--rule);
+            padding: 0.75rem 1rem;
+            margin-bottom: 1rem;
+            border-radius: 0 4px 4px 0;
+        }
+        .highlight p:last-child { margin-bottom: 0; }
+        .note {
+            color: var(--muted);
+            font-size: 0.9rem;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 1.5rem;
+        }
+        pre.licence {
+            font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 1rem;
+            font-size: 0.78rem;
+            line-height: 1.5;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .component { margin-bottom: 2rem; }
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+        .footer a { color: var(--muted); }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #262320;
+                --surface: #2e2a27;
+                --text: #ede7dd;
+                --heading: #ede7dd;
+                --link: #ede7dd;
+                --rule: #78736d;
+                --border: #4c4844;
+                --muted: #a8a096;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<p class="lang"><a href="../third-party-notices.html" hreflang="en" lang="en">English</a></p>
+<h1>Лицензии сторонних компонентов</h1>
+<p class="subtitle">Kvali — интервальное повторение грузинских слов, приложение для Android</p>
+<p class="effective-date">Последнее обновление: 20 декабря 2026 г.</p>
+
+<p class="note">
+    Это перевод. Юридическую силу имеет
+    <a href="../third-party-notices.html" hreflang="en">английская версия</a>: если перевод
+    расходится с ней, действует английский текст. Уведомления об авторских правах и тексты
+    лицензий приводятся на языке оригинала.
+</p>
+
+<p>
+    Версия Kvali из Google Play содержит перечисленные ниже сторонние данные, шрифты и
+    программы. Их уведомления об авторских правах приведены здесь вместе с полными текстами
+    лицензий MIT, BSD, Apache и SIL Open Font; на лицензии Creative Commons и на лицензию,
+    по которой Google предоставляет библиотеки сервисов Google Play, даны ссылки.
+    Приложение перечисляет эти компоненты в разделе
+    <strong>Настройки → Справка → Данные и лицензии</strong> и содержит там те же тексты
+    лицензий MIT, BSD, Apache и Open Font. Ничто в наших
+    <a href="terms-of-service.html">Условиях использования</a> не ограничивает ваших прав
+    по этим лицензиям; если такая лицензия противоречит нашим Условиям, для компонента,
+    который она покрывает, действует лицензия.
+</p>
+<p>
+    Перечисленные ниже источники данных предоставлены их авторами «как есть», без гарантий,
+    как указано в их лицензиях. Всё, что из них взято, хранится внутри Приложения; в
+    интернете Приложение ничего из этого не ищет.
+</p>
+
+<div class="component">
+<h2>Встроенный список слов</h2>
+<p>
+    Подсказки слов, подсказки написания, формы слов и порядок по частотности в Приложении
+    берутся из списка слов, составленного из перечисленных ниже источников. Для Приложения
+    они отобраны, отфильтрованы и объединены. Получившийся список слов распространяется по
+    лицензии
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ru" target="_blank" rel="noopener">Creative Commons «С указанием авторства — С сохранением условий» 4.0 Международная (CC BY-SA 4.0)</a>.
+</p>
+<h3>Викисловарь</h3>
+<p>
+    Грузинские статьи английского Викисловаря (en.wiktionary.org) и русского Викисловаря
+    (ru.wiktionary.org) — заглавные слова, части речи, значения и формы слов, — авторы:
+    участники Викисловаря; извлечены проектом
+    <a href="https://kaikki.org" target="_blank" rel="noopener">kaikki.org</a>. Лицензия
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ru" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+    Каждая статья взята со страницы её заглавного слова в Викисловаре,
+    <code>https://en.wiktionary.org/wiki/&lt;слово&gt;</code> или
+    <code>https://ru.wiktionary.org/wiki/&lt;слово&gt;</code>; авторы перечислены в истории
+    страницы.
+</p>
+<h3>Грузинский словарь Hunspell</h3>
+<p>
+    Грузинский орфографический словарь
+    (<a href="https://github.com/gamag/ka_GE.spell" target="_blank" rel="noopener">ka_GE.spell</a>)
+    Габриэля Маргиани (Gabriel Margiani), созданный из списков слов Дато Бумбеишвили
+    (Dato Bumbeishvili;
+    <a href="https://github.com/bumbeishvili/GeoWordsDatabase" target="_blank" rel="noopener">GeoWordsDatabase</a>,
+    лицензия MIT) и Кевина Скэннелла (Kevin Scannell;
+    Crúbadán, crubadan.org, лицензия
+    <a href="https://creativecommons.org/licenses/by/4.0/deed.ru" target="_blank" rel="noopener">CC BY 4.0</a>).
+    Словарь распространяется по лицензии MIT. В файле его лицензии отдельный
+    правообладатель не назван; словарь указывает авторами перечисленных здесь людей. Текст
+    лицензии MIT:
+</p>
+<pre class="licence">MIT License
+
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE</pre>
+<h3>Лейпцигская коллекция корпусов</h3>
+<p>
+    Частоты слов из грузинского новостного корпуса <code>kat_newscrawl_2016_1M</code>
+    <a href="https://wortschatz-leipzig.de" target="_blank" rel="noopener">Лейпцигской коллекции корпусов</a>
+    (Leipzig Corpora Collection, Лейпцигский университет); по ним упорядочены подсказки.
+    Текста корпуса в Приложении нет. Лицензия Creative Commons «С указанием авторства»
+    (CC BY), как указано в
+    <a href="https://wortschatz-leipzig.de/en/usage" target="_blank" rel="noopener">условиях использования</a>
+    коллекции.
+</p>
+</div>
+
+<div class="component">
+<h2>Примеры фраз: Tatoeba</h2>
+<p>
+    Грузинские примеры фраз и их русские и английские переводы взяты из
+    <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a>, авторы —
+    участники Tatoeba; лицензия
+    <a href="https://creativecommons.org/licenses/by/2.0/fr/deed.ru" target="_blank" rel="noopener">Creative Commons «С указанием авторства» 2.0 Франция (CC BY 2.0 FR)</a>.
+    В Приложение включена их выборка: пробелы по краям убраны, грузинский текст приведён
+    к стандартной форме Юникода. Каждая фраза Приложения с её номером на Tatoeba и автором,
+    а также номер и автор каждого её перевода перечислены на странице
+    <a href="../tatoeba-authors.html" hreflang="en">Authors of Tatoeba Sentences</a> (на
+    английском). Фразы предлагаются непроверенными.
+</p>
+</div>
+
+<div class="component">
+<h2>Уроки грамматики, наборы слов и путь обучения</h2>
+<p>
+    Уроки грамматики со шпаргалками и упражнениями, наборы слов и путь обучения составлены для
+    Приложения. В них нет материалов, лицензия которых требует указать их на этой странице;
+    данные под открытыми лицензиями в Приложении — это список слов и фразы Tatoeba, описанные
+    выше.
+</p>
+</div>
+
+<div class="component">
+<h2>Шрифты: Noto Serif Georgian и PT Serif</h2>
+<p>
+    Грузинский текст в Приложении набран шрифтом Noto Serif Georgian, латиница и
+    кириллица — шрифтом PT Serif. Оба включены без изменений.
+</p>
+<p>
+    Noto Serif Georgian: Copyright 2022 The Noto Project Authors
+    (https://github.com/notofonts/georgian).
+</p>
+<p>
+    PT Serif: Copyright (c) 2010, ParaType Ltd. (http://www.paratype.com/public),
+    with Reserved Font Names "PT Sans", "PT Serif" and "ParaType".
+</p>
+<p>
+    Эти шрифты распространяются по лицензии SIL Open Font License, Version 1.1. Её текст
+    приведён ниже; он также доступен вместе с ответами на частые вопросы на
+    <a href="https://openfontlicense.org" target="_blank" rel="noopener">openfontlicense.org</a>.
+</p>
+<pre class="licence">-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.</pre>
+</div>
+
+<div class="component">
+<h2>Protocol Buffers</h2>
+<p>
+    Copyright 2008 Google Inc. All rights reserved.
+</p>
+<p>
+    Protocol Buffers входят в Приложение в составе AndroidX DataStore
+    (<code>androidx.datastore:datastore-preferences-external-protobuf</code>). Они
+    распространяются по 3-пунктовой лицензии BSD (3-Clause BSD License), текст которой
+    приведён ниже в том виде, в каком он поставляется с этой библиотекой.
+</p>
+<pre class="licence">Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of the copyright holder nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+&quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+</div>
+
+<div class="component">
+<h2>Firebase и сервисы Google Play</h2>
+<p>
+    Приложение отправляет статистику использования и отчёты о сбоях через сервисы Google
+    Firebase (см. нашу <a href="privacy-policy.html">Политику конфиденциальности</a>).
+    Библиотеки, которые это делают, и библиотеки, которыми они пользуются, перечислены
+    ниже.
+</p>
+<h3>Библиотеки Firebase</h3>
+<p>
+    Эти библиотеки Google с открытым кодом распространяются по лицензии Apache License,
+    Version 2.0, текст которой приведён ниже, в разделе «AndroidX, Kotlin и другие
+    библиотеки»:
+</p>
+<ul>
+    <li>Firebase: <code>firebase-common</code>, <code>firebase-common-ktx</code>,
+        <code>firebase-components</code>, <code>firebase-annotations</code>,
+        <code>firebase-crashlytics</code>, <code>firebase-sessions</code>,
+        <code>firebase-installations</code>, <code>firebase-installations-interop</code>,
+        <code>firebase-config-interop</code>, <code>firebase-datatransport</code>,
+        <code>firebase-encoders</code>, <code>firebase-encoders-json</code> и
+        <code>firebase-encoders-proto</code>;</li>
+    <li>транспортные библиотеки Google (<code>com.google.android.datatransport</code>):
+        <code>transport-api</code>, <code>transport-backend-cct</code> и
+        <code>transport-runtime</code>.</li>
+</ul>
+<p>
+    В них входит код ещё двух проектов на лицензии Apache: Tape, Copyright 2012 Square, Inc.
+    (в <code>firebase-crashlytics</code>), и Dagger, Copyright 2012 The Dagger Authors (в
+    <code>firebase-sessions</code> и <code>transport-runtime</code>).
+</p>
+<h3>Библиотеки, которыми они пользуются</h3>
+<p>
+    Тоже по лицензии Apache License, Version 2.0: Guava (<code>guava</code> и
+    <code>failureaccess</code>) компании Google; аннотации Error Prone компании Google;
+    аннотации J2ObjC компании Google; аннотации JSR 305
+    (<code>com.google.code.findbugs:jsr305</code>) и аннотации JSR 330
+    (<code>javax.inject</code>).
+</p>
+<p>
+    Квалификаторы Checker Framework (<code>org.checkerframework:checker-qual</code>)
+    распространяются по лицензии MIT; её текст приведён ниже в том виде, в каком он
+    поставляется с этой библиотекой.
+</p>
+<pre class="licence">Checker Framework qualifiers
+Copyright 2004-present by the Checker Framework developers
+
+MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.</pre>
+<h3>Сервисы Google Play и Firebase Analytics</h3>
+<p>
+    Следующие библиотеки Google не открыты. Google предоставляет их по
+    <a href="https://developer.android.com/studio/terms" target="_blank" rel="noopener">Лицензионному соглашению Android Software Development Kit</a>:
+</p>
+<ul>
+    <li><code>com.google.firebase</code>: <code>firebase-analytics</code> и
+        <code>firebase-measurement-connector</code>;</li>
+    <li><code>com.google.android.gms</code>: <code>play-services-measurement</code>,
+        <code>play-services-measurement-api</code>,
+        <code>play-services-measurement-base</code>,
+        <code>play-services-measurement-impl</code>,
+        <code>play-services-measurement-sdk</code>,
+        <code>play-services-measurement-sdk-api</code>, <code>play-services-base</code>,
+        <code>play-services-basement</code>, <code>play-services-tasks</code>,
+        <code>play-services-stats</code> и <code>play-services-ads-identifier</code>.</li>
+</ul>
+<p>
+    <code>play-services-ads-identifier</code> — библиотека для чтения рекламного
+    идентификатора. Она приходит вместе с Firebase Analytics и есть в пакете Приложения, но
+    Приложение убирает нужное ей разрешение и выключает сбор рекламного идентификатора,
+    поэтому ваш рекламный идентификатор Приложение не собирает.
+</p>
+<h3>Компоненты с открытым кодом внутри библиотек Google</h3>
+<p>
+    Google поставляет каждую из библиотек этого раздела со списком компонентов с открытым
+    кодом, которые в ней есть, и их лицензий. Вот эти компоненты, под названиями Google:
+</p>
+<ul>
+    <li>по лицензии Apache License, Version 2.0: AndroidX lifecycle, apksig,
+        archive_patcher, Dagger, Error Prone, Firebase, FlatBuffers, Google Auto, gsfclient,
+        Guava, HighwayHash, J2ObjC, Jakarta Inject, java_annotations, JSpecify, JsInterop
+        Annotations, JSR 250, JSR 330, Kotlin, Kotlin coroutines, kotlinx_atomicfu,
+        kotlinx_serialization, mobiledatadownload, p2putils, SafeParcelable library и
+        Tink;</li>
+    <li>по лицензии MIT: Animal Sniffer, аннотации и утилиты Checker Framework и файл
+        <code>DivSuffixSorter.java</code> из archive_patcher;</li>
+    <li>по 3-пунктовым лицензиям BSD: JSR 305, Protocol Buffers (в списке также как
+        Protocol Buffers for Java, а его часть для Kotlin — как kotlin) и Protocol Buffers
+        for Go.</li>
+</ul>
+<p>
+    Их уведомления об авторских правах: AndroidX lifecycle — Copyright (c) 2005-2011, The
+    Android Open Source Project; apksig — Copyright (c) 2005-2008, The Android Open Source
+    Project; p2putils — Copyright (C) 2016 The Android Open Source Project; Dagger —
+    Copyright 2012 The Dagger Authors; утилиты Checker Framework — Copyright 2004-present by
+    the Checker Framework developers (текст лицензии MIT — тот же, что приведён выше для
+    квалификаторов Checker Framework; он же покрывает <code>DivSuffixSorter.java</code>).
+    Для Kotlin и J2ObjC списки Google приводят лицензионные файлы проектов целиком, где
+    названы и лицензии других их частей, например компиляторов и инструментов. Тексты
+    лицензий MIT и BSD остальных компонентов — в том виде, в каком их поставляет Google:
+</p>
+<p>Animal Sniffer:</p>
+<pre class="licence">The MIT License
+
+Copyright (c) 2008 Kohsuke Kawaguchi and codehaus.org.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.</pre>
+<p>JSR 305:</p>
+<pre class="licence">Copyright (c) 2007-2009, JSR305 expert group
+All rights reserved.
+
+http://www.opensource.org/licenses/bsd-license.php
+
+Redistribution and use in source and binary forms, with or without 
+modification, are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice, 
+      this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright notice, 
+      this list of conditions and the following disclaimer in the documentation 
+      and/or other materials provided with the distribution.
+    * Neither the name of the JSR305 expert group nor the names of its 
+      contributors may be used to endorse or promote products derived from 
+      this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot; 
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, 
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE 
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE 
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR 
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF 
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS 
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN 
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) 
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE 
+POSSIBILITY OF SUCH DAMAGE.</pre>
+<p>Protocol Buffers:</p>
+<pre class="licence">Copyright 2008 Google Inc.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+&quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Code generated by the Protocol Buffer compiler is owned by the owner
+of the input file used when generating it.  This code is not
+standalone and requires a support library to be linked with it.  This
+support library is itself covered by the above license.</pre>
+<p>Protocol Buffers for Go:</p>
+<pre class="licence">Copyright (c) 2018 The Go Authors. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+&quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+</div>
+
+<div class="component">
+<h2>AndroidX, Kotlin и другие библиотеки</h2>
+<p>
+    Приложение построено на библиотеках AndroidX (Android Jetpack) проекта Android Open
+    Source Project, в их числе Jetpack Compose, Room, Navigation 3, WorkManager, DataStore и
+    Lifecycle; на стандартной библиотеке Kotlin, kotlinx.coroutines и kotlinx.serialization
+    компании JetBrains s.r.o.; на Okio компании Square, Inc.; на Guava ListenableFuture
+    компании Google; на JetBrains Java Annotations и JSpecify. Они распространяются по
+    лицензии Apache License, Version 2.0, полный текст которой приведён ниже.
+</p>
+<pre class="licence">                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      &quot;License&quot; shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      &quot;Legal Entity&quot; shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      &quot;control&quot; means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      &quot;You&quot; (or &quot;Your&quot;) shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      &quot;Source&quot; form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      &quot;Object&quot; form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      &quot;Work&quot; shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      &quot;Derivative Works&quot; shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      &quot;Contribution&quot; shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+
+      &quot;Contributor&quot; shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a &quot;NOTICE&quot; text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an &quot;AS IS&quot; BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS</pre>
+</div>
+
+<div class="footer">
+    <p>&copy; 2026 Leonid Korsakov. Все права защищены.</p>
+    <p>
+        <a href="privacy-policy.html">Политика конфиденциальности</a> &nbsp;|&nbsp;
+        <a href="terms-of-service.html">Условия использования</a> &nbsp;|&nbsp;
+        <a href="data-deletion.html">Удаление данных</a>
+    </p>
+</div>
+
+</div>
+</body>
+</html>
